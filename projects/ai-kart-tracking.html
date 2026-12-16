@@ -3,18 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <meta name="theme-color" content="#faf9f7" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#141311" media="(prefers-color-scheme: dark)">
     <meta name="color-scheme" content="light dark">
     <title>AI Kart Tracking | Ethan Aldred</title>
-    <meta name="description" content="A computer vision system that detects and tracks karts on a racing track in real time, classifying each kart's motion state and flagging stopped karts with a flashing overlay.">
+    <meta name="description" content="A computer vision system that detects and tracks karts on a racing track as the footage plays, classifying each kart's motion state and flagging stopped karts with a flashing overlay.">
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none';">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Ethan Aldred">
     <meta property="og:url" content="https://ethanaldred.com/projects/ai-kart-tracking">
     <meta property="og:title" content="AI Kart Tracking | Ethan Aldred">
-    <meta property="og:description" content="A computer vision system that detects and tracks karts on a racing track in real time, classifying each kart's motion state and flagging stopped karts with a flashing overlay.">
+    <meta property="og:description" content="A computer vision system that detects and tracks karts on a racing track as the footage plays, classifying each kart's motion state and flagging stopped karts with a flashing overlay.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Fira+Code:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
@@ -54,23 +54,22 @@
     </div>
 
     <main id="main-content">
-        <div class="project-detail-card">
         <section class="page-hero">
-            <p class="page-label">Project &middot; Jul 2026</p>
             <h1>AI Kart Tracking</h1>
+            <p class="project-date-line">Jul 2026</p>
         </section>
 
         <section class="section pt-0">
-            <div class="project-summary fade-in">
-                <p class="summary-label">AI Summary</p>
+            <div class="project-summary">
+                <h2 class="summary-heading">AI summary</h2>
                 <div class="summary-body">
                     <p>Inspired by a marshal role at TeamSport, this project builds a computer vision system that processes a karting track video feed frame by frame to detect, track, and classify every kart in view. A YOLO object detector identifies karts in each frame, and a persistent tracker assigns each kart a stable identity across frames. A custom KartState class then measures how far each kart has moved over a rolling window of roughly 0.4 seconds, normalised against the bounding box size so distance judgements are consistent regardless of how close the kart is to the camera. Based on that movement score, each kart is colour-coded green (driving), amber (slow), or red (stopped), with stopped karts rendered as a flashing translucent overlay to draw immediate attention.</p>
-                    <p>The model was trained on a home PC using an RTX 4060 Ti with 8 GB of VRAM, with Python 3.12.3 and the GPU build of PyTorch installed via the cu128 index. Training data came from publicly accessible CCTV footage of a different karting track on YouTube; frames were extracted and every kart was labelled by hand in Roboflow under a single class. A key validation decision was to withhold several complete clips from training entirely and use them as unseen real-world test footage, which proved important in catching a model-selection issue that would otherwise have gone unnoticed.</p>
+                    <p>The model was trained on a home PC using an RTX 4060 Ti with 8 GB of VRAM, with Python 3.12.3 and the GPU build of PyTorch installed via the cu128 index. Training data came from publicly accessible CCTV footage of a different karting track on YouTube; frames were extracted and every kart was labelled by hand in Roboflow under a single class. A key validation decision was to withhold several complete clips from training entirely and use them as unseen test footage, which proved important in catching a model-selection issue that would otherwise have gone unnoticed.</p>
                     <p>The project developed practical skills in the full computer vision pipeline: data collection, manual annotation in Roboflow, YOLO model training on consumer GPU hardware, multi-object tracking, and motion-state classification logic. It also gave hands-on experience with environment setup for GPU-accelerated deep learning on Windows, including resolving CUDA compatibility issues between Python versions and PyTorch build variants.</p>
                 </div>
             </div>
-            <div class="project-summary fade-in" style="margin-top:var(--s6)">
-                <p class="summary-label">Skills Learnt</p>
+            <div class="project-summary" style="margin-top:var(--s6)">
+                <h2 class="summary-heading">Skills learnt</h2>
                 <div class="summary-body">
                     <div class="project-tags">
                         <span class="project-tag">Computer Vision</span>
@@ -80,11 +79,10 @@
                 </div>
             </div>
             <div style="max-width:760px;margin:0 auto;display:flex;align-items:center;gap:var(--s8);flex-wrap:wrap">
-                <a href="/projects" class="btn btn-secondary">&larr; Back to Projects</a>
-                <a href="https://github.com/ealdr/ai-kart-tracking" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-accent">View full project on GitHub &rarr;</a>
+                <a href="/projects" class="btn btn-secondary">Back to projects</a>
+                <a href="https://github.com/ealdr/ai-kart-tracking" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-accent">View full project on GitHub</a>
             </div>
         </section>
-        </div>
     </main>
 
     <footer class="footer">

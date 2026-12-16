@@ -43,30 +43,13 @@ if (navToggle) {
     });
 }
 
-// Scroll fade
-const obs = new IntersectionObserver(entries => {
-    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
-}, { threshold: 0.1, rootMargin: '0px 0px -30px 0px' });
-document.querySelectorAll('.fade-in').forEach(el => obs.observe(el));
-
-// Project card reveal — outline shows immediately, content fades in with stagger
-document.body.classList.add('js-cards-reveal');
-function revealCards(panel) {
-    if (!panel) return;
-    const cards = Array.from(panel.querySelectorAll('.project-card')).filter(c => c.style.display !== 'none');
-    cards.forEach((card, i) => {
-        card.classList.remove('card-loaded');
-        setTimeout(() => card.classList.add('card-loaded'), 80 + i * 70);
-    });
-}
-
 // Project tabs — ARIA-compliant with arrow key navigation + URL sync
 const tabBtns = document.querySelectorAll('.tab-btn');
 if (tabBtns.length) {
     // Only active tab is in tab order; inactive tabs use tabindex="-1"
     tabBtns.forEach((btn, i) => btn.setAttribute('tabindex', i === 0 ? '0' : '-1'));
 
-    function activateTab(btn, updateUrl, animate = true) {
+    function activateTab(btn, updateUrl) {
         tabBtns.forEach(b => {
             b.classList.remove('active');
             b.setAttribute('aria-selected', 'false');
@@ -78,7 +61,6 @@ if (tabBtns.length) {
         btn.setAttribute('tabindex', '0');
         const panel = document.getElementById('panel-' + btn.dataset.tab);
         panel.classList.add('active');
-        if (animate) revealCards(panel);
         // Sync tab state to URL query param
         if (updateUrl !== false) {
             const url = new URL(location.href);
@@ -90,7 +72,7 @@ if (tabBtns.length) {
     // Restore tab from URL on page load
     const urlTab = new URL(location.href).searchParams.get('tab');
     const initialBtn = urlTab ? Array.from(tabBtns).find(b => b.dataset.tab === urlTab) : null;
-    if (initialBtn) activateTab(initialBtn, false, false);
+    if (initialBtn) activateTab(initialBtn, false);
 
     tabBtns.forEach((btn, i) => {
         btn.addEventListener('click', () => activateTab(btn));
@@ -166,7 +148,7 @@ if (filterBar) {
     if (sortBtn) {
         sortBtn.addEventListener('click', () => {
             sortNewest = !sortNewest;
-            sortBtn.textContent = sortNewest ? 'Newest ↓' : 'Oldest ↑';
+            sortBtn.textContent = sortNewest ? 'Newest first' : 'Oldest first';
             applyFilterSort();
         });
     }
@@ -176,7 +158,6 @@ if (filterBar) {
     });
 
     updateSortVisibility();
-    revealCards(document.querySelector('.tab-panel.active'));
 }
 
 // Section nav active state

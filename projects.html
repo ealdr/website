@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <meta name="theme-color" content="#faf9f7" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#141311" media="(prefers-color-scheme: dark)">
     <meta name="color-scheme" content="light dark">
     <title>Projects | Ethan Aldred</title>
@@ -55,7 +55,6 @@
 
     <main id="main-content">
         <section class="page-hero">
-            <p class="page-label">Work</p>
             <h1>Projects</h1>
             <p class="subtitle">Projects from my GitHub; hands-on experience across cloud, cybersecurity, networks and AI.</p>
         </section>
@@ -74,20 +73,18 @@
                     <button class="filter-btn" data-filter="net">Networking</button>
                     <button class="filter-btn" data-filter="ai">AI</button>
                 </div>
-                <button class="sort-btn" id="sort-date" aria-label="Sort completed projects by date">Newest ↓</button>
+                <button class="sort-btn" id="sort-date" aria-label="Sort completed projects by date">Newest first</button>
             </div>
 
             <div class="tab-panel active" id="panel-completed" role="tabpanel">
                 <p class="filter-empty" id="empty-completed">No projects match this filter.</p>
                 <div class="project-card" data-date="2026-07" data-tags="ai,plat">
+                    <h3>AI Kart Tracking</h3>
                     <div class="project-card-header">
-                        <div class="project-status status-complete">
-                            <span class="status-dot" aria-hidden="true"></span> Complete
-                        </div>
+                        <div class="project-status status-complete">Complete</div>
                         <span class="project-date">Jul 2026</span>
                     </div>
-                    <h3>AI Kart Tracking</h3>
-                    <p class="project-desc">A computer vision system that detects and tracks karts on a racing track in real time, classifying each kart's motion state and flagging stopped karts with a flashing overlay.</p>
+                    <p class="project-desc">A computer vision system that detects and tracks karts on a racing track as the footage plays, classifying each kart's motion state and flagging stopped karts with a flashing overlay.</p>
                     <div class="project-tags">
                         <span class="project-tag tag-ai">Computer Vision</span>
                         <span class="project-tag tag-ai">Object Tracking</span>
@@ -95,19 +92,17 @@
                         <span class="project-tag tag-plat">PyTorch</span>
                     </div>
                     <div class="project-card-actions">
-                        <a href="/projects/ai-kart-tracking" class="btn btn-primary btn-sm">View Project &rarr;</a>
-                        <a href="https://github.com/ealdr/ai-kart-tracking" target="_blank" rel="noopener noreferrer" class="project-link">View on GitHub &rarr;</a>
+                        <a href="/projects/ai-kart-tracking" class="btn btn-primary btn-sm">View project</a>
+                        <a href="https://github.com/ealdr/ai-kart-tracking" target="_blank" rel="noopener noreferrer" class="project-link">View on GitHub</a>
                     </div>
                 </div>
 
                 <div class="project-card" data-date="2025-09" data-tags="cloud,sec,plat">
+                    <h3>Deploying a Honeypot with T-Pot on AWS</h3>
                     <div class="project-card-header">
-                        <div class="project-status status-complete">
-                            <span class="status-dot" aria-hidden="true"></span> Complete
-                        </div>
+                        <div class="project-status status-complete">Complete</div>
                         <span class="project-date">Sep 2025</span>
                     </div>
-                    <h3>Deploying a Honeypot with T-Pot on AWS</h3>
                     <p class="project-desc">This project documents the deployment of a T-Pot honeypot on an AWS EC2 instance. The goal was to capture malicious traffic and analyse attack patterns targeting cloud infrastructure.</p>
                     <div class="project-tags">
                         <span class="project-tag tag-cloud">AWS</span>
@@ -118,19 +113,17 @@
                         <span class="project-tag tag-plat">Linux</span>
                     </div>
                     <div class="project-card-actions">
-                        <a href="/projects/deploying-a-honeypot-with-t-pot-on-aws" class="btn btn-primary btn-sm">View Project &rarr;</a>
-                        <a href="https://github.com/ealdr/Deploying-a-Honeypot-with-T-Pot-on-AWS" target="_blank" rel="noopener noreferrer" class="project-link">View on GitHub &rarr;</a>
+                        <a href="/projects/deploying-a-honeypot-with-t-pot-on-aws" class="btn btn-primary btn-sm">View project</a>
+                        <a href="https://github.com/ealdr/Deploying-a-Honeypot-with-T-Pot-on-AWS" target="_blank" rel="noopener noreferrer" class="project-link">View on GitHub</a>
                     </div>
                 </div>
 
                 <div class="project-card" data-date="2025-08" data-tags="plat,net">
+                    <h3>Pi-hole with Docker on Raspberry Pi</h3>
                     <div class="project-card-header">
-                        <div class="project-status status-complete">
-                            <span class="status-dot" aria-hidden="true"></span> Complete
-                        </div>
+                        <div class="project-status status-complete">Complete</div>
                         <span class="project-date">Aug 2025</span>
                     </div>
-                    <h3>Pi-hole with Docker on Raspberry Pi</h3>
                     <p class="project-desc">Deploying Pi-hole as a network-wide ad blocker using Docker on a Raspberry Pi. Configured as a DNS sinkhole to block ads and trackers across all devices on the local network.</p>
                     <div class="project-tags">
                         <span class="project-tag tag-plat">Raspberry Pi</span>
@@ -141,8 +134,8 @@
                         <span class="project-tag tag-plat">Linux</span>
                     </div>
                     <div class="project-card-actions">
-                        <a href="/projects/pi-hole-with-docker-on-raspberry-pi" class="btn btn-primary btn-sm">View Project &rarr;</a>
-                        <a href="https://github.com/ealdr/Pi-hole-with-Docker-on-Raspberry-Pi-Project-" target="_blank" rel="noopener noreferrer" class="project-link">View on GitHub &rarr;</a>
+                        <a href="/projects/pi-hole-with-docker-on-raspberry-pi" class="btn btn-primary btn-sm">View project</a>
+                        <a href="https://github.com/ealdr/Pi-hole-with-Docker-on-Raspberry-Pi-Project-" target="_blank" rel="noopener noreferrer" class="project-link">View on GitHub</a>
                     </div>
                 </div>
             </div>
@@ -151,12 +144,10 @@
                 <p class="filter-empty" id="empty-planned">No projects match this filter.</p>
 
                 <div class="project-card" data-tags="cloud,sec">
-                    <div class="project-card-header">
-                        <div class="project-status status-planned">
-                            <span class="status-dot" aria-hidden="true"></span> Planned
-                        </div>
-                    </div>
                     <h3>IAM Security Audit</h3>
+                    <div class="project-card-header">
+                        <div class="project-status status-planned">Planned</div>
+                    </div>
                     <p class="project-desc">Configuring an AWS account with intentionally misconfigured IAM policies, then identifying and remediating each issue. Documenting overly permissive roles, missing MFA, unused credentials, and the fixes applied.</p>
                     <div class="project-tags">
                         <span class="project-tag tag-cloud">AWS</span>
@@ -167,12 +158,10 @@
                 </div>
 
                 <div class="project-card" data-tags="cloud,sec">
-                    <div class="project-card-header">
-                        <div class="project-status status-planned">
-                            <span class="status-dot" aria-hidden="true"></span> Planned
-                        </div>
-                    </div>
                     <h3>AWS Security Alerts</h3>
+                    <div class="project-card-header">
+                        <div class="project-status status-planned">Planned</div>
+                    </div>
                     <p class="project-desc">AWS security alert pipeline. Using; GuardDuty, CloudWatch rule, SNS topic, email and phone which is verified with GuardDuty sample alerts.</p>
                     <div class="project-tags">
                         <span class="project-tag tag-cloud">AWS</span>
@@ -184,12 +173,10 @@
                 </div>
 
                 <div class="project-card" data-tags="sec,plat">
-                    <div class="project-card-header">
-                        <div class="project-status status-planned">
-                            <span class="status-dot" aria-hidden="true"></span> Planned
-                        </div>
-                    </div>
                     <h3>SIEM Lab with Wazuh</h3>
+                    <div class="project-card-header">
+                        <div class="project-status status-planned">Planned</div>
+                    </div>
                     <p class="project-desc">Deploying Wazuh as an open-source SIEM in a virtual lab environment to collect and analyse logs. Building detection rules, creating dashboards, and documenting findings from simulated network traffic.</p>
                     <div class="project-tags">
                         <span class="project-tag tag-sec">Wazuh</span>
@@ -201,13 +188,11 @@
                 </div>
 
                 <div class="project-card" data-tags="net,sec">
-                    <div class="project-card-header">
-                        <div class="project-status status-planned">
-                            <span class="status-dot" aria-hidden="true"></span> Planned
-                        </div>
-                    </div>
                     <h3>Packet Capture &amp; Protocol Analysis Lab</h3>
-                    <p class="project-desc">Capturing and dissecting real attack tool traffic — nmap scans, exploitation attempts — using Wireshark and tshark, with a written protocol-level breakdown of each technique.</p>
+                    <div class="project-card-header">
+                        <div class="project-status status-planned">Planned</div>
+                    </div>
+                    <p class="project-desc">Capturing and dissecting attack tool traffic — nmap scans, exploitation attempts — using Wireshark and tshark, with a written protocol-level breakdown of each technique.</p>
                     <div class="project-tags">
                         <span class="project-tag tag-net">Wireshark</span>
                         <span class="project-tag tag-net">tshark</span>
@@ -217,12 +202,10 @@
                 </div>
 
                 <div class="project-card" data-tags="ai,sec">
-                    <div class="project-card-header">
-                        <div class="project-status status-planned">
-                            <span class="status-dot" aria-hidden="true"></span> Planned
-                        </div>
-                    </div>
                     <h3>Prompt Injection Testing Lab</h3>
+                    <div class="project-card-header">
+                        <div class="project-status status-planned">Planned</div>
+                    </div>
                     <p class="project-desc">Building a deliberately vulnerable LLM application and systematically testing direct injection, indirect injection, and jailbreak techniques against it — measuring attack success rates and evaluating mitigations.</p>
                     <div class="project-tags">
                         <span class="project-tag tag-ai">Ollama</span>
@@ -233,12 +216,10 @@
                 </div>
 
                 <div class="project-card" data-tags="sec">
-                    <div class="project-card-header">
-                        <div class="project-status status-planned">
-                            <span class="status-dot" aria-hidden="true"></span> Planned
-                        </div>
-                    </div>
                     <h3>Juiceshop</h3>
+                    <div class="project-card-header">
+                        <div class="project-status status-planned">Planned</div>
+                    </div>
                     <p class="project-desc">Practising web application security using OWASP Juice Shop — identifying and exploiting common vulnerabilities such as SQL injection, XSS, and broken authentication.</p>
                     <div class="project-tags">
                         <span class="project-tag tag-sec">OWASP</span>
@@ -249,12 +230,10 @@
                 </div>
 
                 <div class="project-card" data-tags="sec,plat">
-                    <div class="project-card-header">
-                        <div class="project-status status-planned">
-                            <span class="status-dot" aria-hidden="true"></span> Planned
-                        </div>
-                    </div>
                     <h3>Metasploitable</h3>
+                    <div class="project-card-header">
+                        <div class="project-status status-planned">Planned</div>
+                    </div>
                     <p class="project-desc">Penetration testing practice against Metasploitable — a deliberately vulnerable Linux VM. Using Metasploit Framework to discover, exploit, and document vulnerabilities.</p>
                     <div class="project-tags">
                         <span class="project-tag tag-sec">Metasploit</span>
@@ -265,12 +244,10 @@
                 </div>
 
                 <div class="project-card" data-tags="ai,cloud,sec">
-                    <div class="project-card-header">
-                        <div class="project-status status-planned">
-                            <span class="status-dot" aria-hidden="true"></span> Planned
-                        </div>
-                    </div>
                     <h3>LLM Log Analyser</h3>
+                    <div class="project-card-header">
+                        <div class="project-status status-planned">Planned</div>
+                    </div>
                     <p class="project-desc">Using the Claude API and AWS Bedrock to automatically triage and summarise T-Pot honeypot attack logs — identifying attack patterns, top threat actors, and anomalies via a Lambda pipeline.</p>
                     <div class="project-tags">
                         <span class="project-tag tag-ai">Claude API</span>
@@ -282,12 +259,10 @@
                 </div>
 
                 <div class="project-card" data-tags="cloud">
-                    <div class="project-card-header">
-                        <div class="project-status status-planned">
-                            <span class="status-dot" aria-hidden="true"></span> Planned
-                        </div>
-                    </div>
                     <h3>Terraform</h3>
+                    <div class="project-card-header">
+                        <div class="project-status status-planned">Planned</div>
+                    </div>
                     <p class="project-desc">Infrastructure as code using Terraform to provision and manage cloud resources on AWS. Automating repeatable deployments and environment configurations.</p>
                     <div class="project-tags">
                         <span class="project-tag tag-cloud">Terraform</span>
@@ -298,12 +273,10 @@
                 </div>
 
                 <div class="project-card" data-tags="sec">
-                    <div class="project-card-header">
-                        <div class="project-status status-planned">
-                            <span class="status-dot" aria-hidden="true"></span> Planned
-                        </div>
-                    </div>
                     <h3>Malware Analysis Sandbox</h3>
+                    <div class="project-card-header">
+                        <div class="project-status status-planned">Planned</div>
+                    </div>
                     <p class="project-desc">Building an isolated sandbox environment to safely detonate and analyse malware samples. Capturing behavioural indicators, network traffic, and system changes.</p>
                     <div class="project-tags">
                         <span class="project-tag tag-sec">Malware</span>
@@ -315,12 +288,12 @@
 
             </div>
 
-            <div class="github-cta fade-in">
+            <div class="github-cta">
                 <p>See all my repositories on GitHub</p>
-                <a href="https://github.com/ealdr" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Visit github.com/ealdr &rarr;</a>
+                <a href="https://github.com/ealdr" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Visit github.com/ealdr</a>
                 <br>
                 <br>
-                <a href="/" class="btn btn-secondary">&larr; Back to Home</a>
+                <a href="/" class="btn btn-secondary">Back to home</a>
             </div>
         </section>
     </main>

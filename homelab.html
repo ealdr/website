@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <meta name="theme-color" content="#faf9f7" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#141311" media="(prefers-color-scheme: dark)">
     <meta name="color-scheme" content="light dark">
     <title>Homelab | Ethan Aldred</title>
@@ -67,22 +67,19 @@
     </nav>
 
     <main id="main-content">
-        <section class="homelab-section homelab-section--title fade-in">
-            <p class="page-label">breakdown</p>
+        <section class="homelab-section homelab-section--title">
             <h1 class="homelab-title">Homelab</h1>
         </section>
 
         <section id="overview" class="homelab-section homelab-section--first">
-            <p class="page-label">overview</p>
             <h2 class="homelab-section-title">Overview</h2>
-            <a href="/homelab#" class="back-to-top" aria-label="Back to top">&uarr; Back to top</a>
+            <a href="/homelab#" class="back-to-top" aria-label="Back to top">Back to top</a>
             <p class="homelab-intro">A self-hosted homelab running a k3s Kubernetes cluster across a fleet of Raspberry Pi 5s, managed behind OPNsense with segmented VLANs, centralised monitoring, and a mix of production and experimental services.</p>
         </section>
 
         <section id="topology" class="homelab-section">
-            <p class="page-label">topology</p>
             <h2 class="homelab-section-title">Topology</h2>
-            <a href="/homelab#" class="back-to-top" aria-label="Back to top">&uarr; Back to top</a>
+            <a href="/homelab#" class="back-to-top" aria-label="Back to top">Back to top</a>
             <p class="homelab-intro">The topology of my homelab; hardware, software stack, monitoring, and access surfaces. Use the toggles to filter what's shown.</p>
             <div class="topology-wrap">
             <div class="tog-bar">
@@ -107,7 +104,7 @@
             
             <rect x="160" y="72" width="360" height="60" rx="6" fill="#16130e" stroke="rgba(212,168,67,0.3)" stroke-width="0.5"/>
             <text x="340" y="90" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="12" font-weight="500" fill="#ECE7DC">OPNsense — router / firewall</text>
-            <text x="340" y="107" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#7a7060">4 VLANs · management · compute · storage · cameras</text>
+            <text x="340" y="107" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#7a7060">4 VLANs, management, compute, storage, cameras</text>
             <text x="340" y="122" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#3a3428">x86 Mini PC</text>
             <line x1="340" y1="132" x2="340" y2="152" stroke="rgba(236,231,220,0.12)" stroke-width="0.5" marker-end="url(#a)"/>
             
@@ -140,13 +137,13 @@
             </g>
             <g id="sw-sentinel">
               <rect x="26" y="350" width="100" height="15" rx="3" fill="rgba(147,201,154,0.07)" stroke="rgba(147,201,154,0.18)" stroke-width="0.5"/>
-              <text x="76" y="358" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#93C99A">k3s control · etcd</text>
+              <text x="76" y="358" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#93C99A">k3s control, etcd</text>
               <rect x="26" y="369" width="100" height="15" rx="3" fill="rgba(147,201,154,0.07)" stroke="rgba(147,201,154,0.18)" stroke-width="0.5"/>
-              <text x="76" y="377" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#93C99A">coredns · traefik</text>
+              <text x="76" y="377" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#93C99A">coredns, traefik</text>
               <rect x="26" y="388" width="100" height="15" rx="3" fill="rgba(147,201,154,0.07)" stroke="rgba(147,201,154,0.18)" stroke-width="0.5"/>
               <text x="76" y="396" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#93C99A">pi-hole</text>
               <rect x="26" y="407" width="100" height="15" rx="3" fill="rgba(147,201,154,0.07)" stroke="rgba(147,201,154,0.18)" stroke-width="0.5"/>
-              <text x="76" y="415" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#93C99A">grafana · prometheus</text>
+              <text x="76" y="415" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#93C99A">grafana, prometheus</text>
               <rect x="26" y="426" width="100" height="15" rx="3" fill="rgba(147,201,154,0.07)" stroke="rgba(147,201,154,0.18)" stroke-width="0.5"/>
               <text x="76" y="434" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#93C99A">loki</text>
             </g>
@@ -183,7 +180,7 @@
               <rect x="156" y="388" width="100" height="15" rx="3" fill="rgba(147,201,154,0.07)" stroke="rgba(147,201,154,0.18)" stroke-width="0.5"/>
               <text x="206" y="396" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#93C99A">gitea</text>
               <rect x="156" y="407" width="100" height="15" rx="3" fill="rgba(147,201,154,0.07)" stroke="rgba(147,201,154,0.18)" stroke-width="0.5"/>
-              <text x="206" y="415" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#93C99A">docker · portainer</text>
+              <text x="206" y="415" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#93C99A">docker, portainer</text>
             </g>
             <g id="visor-forge">
               <rect x="156" y="426" width="100" height="15" rx="3" fill="rgba(212,168,67,0.12)" stroke="rgba(212,168,67,0.4)" stroke-width="0.5"/>
@@ -231,7 +228,7 @@
               <rect x="416" y="254" width="100" height="15" rx="3" fill="rgba(212,168,67,0.07)" stroke="rgba(212,168,67,0.2)" stroke-width="0.5"/>
               <text x="466" y="262" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#D4A843">Windows PC</text>
               <rect x="416" y="273" width="100" height="15" rx="3" fill="rgba(212,168,67,0.07)" stroke="rgba(212,168,67,0.2)" stroke-width="0.5"/>
-              <text x="466" y="281" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#D4A843">SSD · no monitor</text>
+              <text x="466" y="281" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#D4A843">SSD, no monitor</text>
               <rect x="416" y="292" width="100" height="15" rx="3" fill="rgba(212,168,67,0.07)" stroke="rgba(212,168,67,0.2)" stroke-width="0.5"/>
               <text x="466" y="300" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#D4A843">Gigabit ethernet</text>
               <rect x="416" y="311" width="100" height="15" rx="3" fill="rgba(212,168,67,0.07)" stroke="rgba(212,168,67,0.2)" stroke-width="0.5"/>
@@ -245,7 +242,7 @@
               <rect x="416" y="368" width="100" height="15" rx="3" fill="rgba(147,201,154,0.07)" stroke="rgba(147,201,154,0.18)" stroke-width="0.5"/>
               <text x="466" y="376" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#93C99A">claude code</text>
               <rect x="416" y="387" width="100" height="15" rx="3" fill="rgba(147,201,154,0.07)" stroke="rgba(147,201,154,0.18)" stroke-width="0.5"/>
-              <text x="466" y="395" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#93C99A">tailscale · RDP</text>
+              <text x="466" y="395" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#93C99A">tailscale, RDP</text>
               <rect x="416" y="406" width="100" height="15" rx="3" fill="rgba(147,201,154,0.07)" stroke="rgba(147,201,154,0.18)" stroke-width="0.5"/>
               <text x="466" y="414" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#93C99A">vs code</text>
             </g>
@@ -278,7 +275,7 @@
               <rect x="546" y="350" width="100" height="15" rx="3" fill="rgba(224,128,128,0.08)" stroke="rgba(224,128,128,0.25)" stroke-width="0.5"/>
               <text x="596" y="358" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#E08080">ping check only</text>
               <rect x="546" y="369" width="100" height="15" rx="3" fill="rgba(224,128,128,0.05)" stroke="rgba(224,128,128,0.15)" stroke-width="0.5"/>
-              <text x="596" y="377" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#7a7060">no script · closed OS</text>
+              <text x="596" y="377" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#7a7060">no script, closed OS</text>
             </g>
             
             <g id="visor-layer">
@@ -307,9 +304,9 @@
             <rect x="180" y="614" width="320" height="80" rx="6" fill="#16130e" stroke="rgba(212,168,67,0.4)" stroke-width="0.5"/>
             <rect x="188" y="614" width="304" height="1" rx="1" fill="#D4A843" opacity="0.5"/>
             <text x="340" y="633" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="12" font-weight="500" fill="#ECE7DC">Visor — Node.js / Express</text>
-            <text x="340" y="650" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#7a7060">hosted on Sentinel · serves /api/status</text>
-            <text x="340" y="665" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#7a7060">heartbeat 60s timeout → offline · responsive HTML</text>
-            <text x="340" y="680" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#3a3428">Argus: polled directly by Visor via ping · no agent needed</text>
+            <text x="340" y="650" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#7a7060">hosted on Sentinel, serves /api/status</text>
+            <text x="340" y="665" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#7a7060">heartbeat 60s timeout → offline, responsive HTML</text>
+            <text x="340" y="680" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#3a3428">Argus: polled directly by Visor via ping, no agent needed</text>
             <line x1="340" y1="694" x2="340" y2="714" stroke="rgba(236,231,220,0.15)" stroke-width="0.5" marker-end="url(#a)"/>
             </g>
             
@@ -325,7 +322,7 @@
             <rect x="28"  y="764" width="166" height="15" rx="3" fill="rgba(147,201,154,0.07)" stroke="rgba(147,201,154,0.18)" stroke-width="0.5"/>
             <text x="111" y="772" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#93C99A">Chromium kiosk mode</text>
             <rect x="28"  y="783" width="166" height="15" rx="3" fill="rgba(147,201,154,0.07)" stroke="rgba(147,201,154,0.18)" stroke-width="0.5"/>
-            <text x="111" y="791" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#93C99A">fullscreen · auto-launch</text>
+            <text x="111" y="791" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#93C99A">fullscreen, auto-launch</text>
             <rect x="28"  y="802" width="166" height="15" rx="3" fill="rgba(147,201,154,0.07)" stroke="rgba(147,201,154,0.18)" stroke-width="0.5"/>
             <text x="111" y="810" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#93C99A">startup script on Sentinel</text>
             
@@ -345,19 +342,19 @@
             <rect x="484" y="714" width="170" height="1" rx="1" fill="#93C99A" opacity="0.5"/>
             <text x="569" y="732" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="11" font-weight="500" fill="#ECE7DC">Desktop browser</text>
             <rect x="484" y="745" width="170" height="15" rx="3" fill="rgba(212,168,67,0.07)" stroke="rgba(212,168,67,0.2)" stroke-width="0.5"/>
-            <text x="569" y="753" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#D4A843">laptop · any browser</text>
+            <text x="569" y="753" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#D4A843">laptop, any browser</text>
             <rect x="484" y="764" width="170" height="15" rx="3" fill="rgba(147,201,154,0.07)" stroke="rgba(147,201,154,0.18)" stroke-width="0.5"/>
             <text x="569" y="772" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#93C99A">via Tailscale</text>
             <rect x="484" y="783" width="170" height="15" rx="3" fill="rgba(147,201,154,0.07)" stroke="rgba(147,201,154,0.18)" stroke-width="0.5"/>
             <text x="569" y="791" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#93C99A">full 4-col grid layout</text>
             <rect x="484" y="802" width="170" height="15" rx="3" fill="rgba(147,201,154,0.07)" stroke="rgba(147,201,154,0.18)" stroke-width="0.5"/>
-            <text x="569" y="810" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#93C99A">or LAN direct · visor.home</text>
+            <text x="569" y="810" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#93C99A">or LAN direct, visor.home</text>
             
             <path d="M76 714 L76 560" stroke="rgba(147,201,154,0.12)" stroke-width="0.5" stroke-dasharray="4 3" fill="none" marker-end="url(#a)"/>
             <text x="58" y="638" font-family="IBM Plex Mono" font-size="8" fill="#3a3428">HDMI</text>
             
             <rect x="180" y="840" width="320" height="36" rx="6" fill="#16130e" stroke="rgba(147,201,154,0.2)" stroke-width="0.5"/>
-            <text x="340" y="858" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="11" font-weight="500" fill="#ECE7DC">Tailscale mesh — iPhone · laptop · anywhere</text>
+            <text x="340" y="858" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="11" font-weight="500" fill="#ECE7DC">Tailscale mesh: iPhone, laptop, anywhere</text>
             <line x1="340" y1="826" x2="340" y2="840" stroke="rgba(147,201,154,0.2)" stroke-width="0.5" marker-end="url(#a)"/>
             <path d="M569 826 L569 834 L500 840" stroke="rgba(147,201,154,0.15)" stroke-width="0.5" fill="none" marker-end="url(#a)"/>
             </g>
@@ -374,13 +371,13 @@
               <text x="254" y="916" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="8" fill="#D4A843">future addition</text>
               <g id="hw-vault">
                 <rect x="26" y="946" width="110" height="15" rx="3" fill="rgba(212,168,67,0.07)" stroke="rgba(212,168,67,0.2)" stroke-width="0.5"/>
-                <text x="81" y="954" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#D4A843">NAS · 2× HDD ZFS</text>
+                <text x="81" y="954" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#D4A843">NAS, 2× HDD ZFS</text>
               </g>
               <g id="sw-vault">
                 <rect x="146" y="946" width="162" height="15" rx="3" fill="rgba(147,201,154,0.07)" stroke="rgba(147,201,154,0.15)" stroke-width="0.5"/>
-                <text x="227" y="954" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#93C99A">TrueNAS · NFS · SMB · restic</text>
+                <text x="227" y="954" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#93C99A">TrueNAS, NFS, SMB, restic</text>
                 <rect x="26"  y="965" width="284" height="15" rx="3" fill="rgba(147,201,154,0.05)" stroke="rgba(147,201,154,0.1)" stroke-width="0.5"/>
-                <text x="168" y="973" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#7a7060">off-node backup · Nextcloud storage</text>
+                <text x="168" y="973" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#7a7060">off-node backup, Nextcloud storage</text>
               </g>
               <text x="168" y="994" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#3a3428">add later when Nextcloud storage grows</text>
             </g>
@@ -396,15 +393,15 @@
               <text x="608" y="916" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="8" fill="#D4A843">future addition</text>
               <g id="hw-jetkvm">
                 <rect x="420" y="946" width="110" height="15" rx="3" fill="rgba(212,168,67,0.07)" stroke="rgba(212,168,67,0.2)" stroke-width="0.5"/>
-                <text x="475" y="954" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#D4A843">JetKVM · HDMI+USB</text>
+                <text x="475" y="954" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#D4A843">JetKVM, HDMI+USB</text>
                 <rect x="534" y="946" width="120" height="15" rx="3" fill="rgba(212,168,67,0.07)" stroke="rgba(212,168,67,0.2)" stroke-width="0.5"/>
                 <text x="594" y="954" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#D4A843">ATX power ext.</text>
               </g>
               <g id="sw-jetkvm">
                 <rect x="420" y="965" width="234" height="15" rx="3" fill="rgba(147,201,154,0.07)" stroke="rgba(147,201,154,0.15)" stroke-width="0.5"/>
-                <text x="537" y="973" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#93C99A">BIOS access · out-of-band · headless recovery</text>
+                <text x="537" y="973" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#93C99A">BIOS access, out-of-band, headless recovery</text>
               </g>
-              <text x="537" y="994" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#3a3428">Citadel recovery · essential for headless node</text>
+              <text x="537" y="994" text-anchor="middle" dominant-baseline="central" font-family="IBM Plex Mono" font-size="9" fill="#3a3428">Citadel recovery, essential for headless node</text>
             </g>
             
             <rect x="18"  y="1030" width="10" height="10" rx="2" fill="rgba(212,168,67,0.07)" stroke="rgba(212,168,67,0.3)" stroke-width="0.5"/>
@@ -425,45 +422,39 @@
         </section>
 
         <section id="hardware" class="homelab-section">
-            <p class="page-label">hardware</p>
             <h2 class="homelab-section-title">Hardware</h2>
-            <a href="/homelab#" class="back-to-top" aria-label="Back to top">&uarr; Back to top</a>
-            <p class="homelab-intro">Coming soon.</p>
+            <a href="/homelab#" class="back-to-top" aria-label="Back to top">Back to top</a>
+            <p class="homelab-intro">This section is still being written.</p>
         </section>
 
         <section id="software" class="homelab-section">
-            <p class="page-label">software</p>
             <h2 class="homelab-section-title">Software</h2>
-            <a href="/homelab#" class="back-to-top" aria-label="Back to top">&uarr; Back to top</a>
-            <p class="homelab-intro">Coming soon.</p>
+            <a href="/homelab#" class="back-to-top" aria-label="Back to top">Back to top</a>
+            <p class="homelab-intro">This section is still being written.</p>
         </section>
 
         <section id="monitoring" class="homelab-section">
-            <p class="page-label">monitoring</p>
             <h2 class="homelab-section-title">Monitoring</h2>
-            <a href="/homelab#" class="back-to-top" aria-label="Back to top">&uarr; Back to top</a>
-            <p class="homelab-intro">Coming soon.</p>
+            <a href="/homelab#" class="back-to-top" aria-label="Back to top">Back to top</a>
+            <p class="homelab-intro">This section is still being written.</p>
         </section>
 
         <section id="services" class="homelab-section">
-            <p class="page-label">services</p>
             <h2 class="homelab-section-title">Services</h2>
-            <a href="/homelab#" class="back-to-top" aria-label="Back to top">&uarr; Back to top</a>
-            <p class="homelab-intro">Coming soon.</p>
+            <a href="/homelab#" class="back-to-top" aria-label="Back to top">Back to top</a>
+            <p class="homelab-intro">This section is still being written.</p>
         </section>
 
         <section id="future-additions" class="homelab-section">
-            <p class="page-label">future additions</p>
             <h2 class="homelab-section-title">Future Additions</h2>
-            <a href="/homelab#" class="back-to-top" aria-label="Back to top">&uarr; Back to top</a>
-            <p class="homelab-intro">Coming soon.</p>
+            <a href="/homelab#" class="back-to-top" aria-label="Back to top">Back to top</a>
+            <p class="homelab-intro">This section is still being written.</p>
         </section>
 
         <section id="honorable-mentions" class="homelab-section homelab-section--last">
-            <p class="page-label">honorable mentions</p>
             <h2 class="homelab-section-title">Honourable Mentions</h2>
-            <a href="/homelab#" class="back-to-top" aria-label="Back to top">&uarr; Back to top</a>
-            <p class="homelab-intro">Coming soon.</p>
+            <a href="/homelab#" class="back-to-top" aria-label="Back to top">Back to top</a>
+            <p class="homelab-intro">This section is still being written.</p>
         </section>
     </main>
 
