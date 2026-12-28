@@ -8,7 +8,9 @@
 
 Start with:
 
-    git fetch origin testing && git checkout -B testing origin/testing
+    git fetch origin testing:refs/remotes/origin/testing
+    git checkout testing || git checkout -b testing origin/testing
+    git merge --ff-only origin/testing
 
 ## Notes
 - Plain HTML, CSS and JavaScript with no build step. Preview from the repo root: `http-server . -p 8080`
