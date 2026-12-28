@@ -300,6 +300,10 @@ a{color:inherit;text-decoration:none}
     font-weight:700;color:var(--text-strong);
     margin-bottom:var(--s4);line-height:var(--leading-snug);
 }
+.build-body{max-width:760px;margin:0 auto}
+.build-body p{font-family:var(--font-sans);font-size:var(--text-md);color:var(--text);line-height:var(--leading-relaxed);margin-bottom:var(--s7)}
+.build-body .build-heading + p{margin-bottom:var(--s5)}
+.page-hero .btn{margin-top:var(--s5)}
 .page-hero .subtitle{
     font-family:var(--font-sans);
     font-size:var(--text-md);color:var(--text-muted);
@@ -513,9 +517,11 @@ a{color:inherit;text-decoration:none}
 
 /* ─── PROJECT SUMMARY ─────────────────────────────────────────── */
 .project-summary{max-width:760px;margin:0 auto var(--s10);}
+.project-summary + .project-summary{margin-top:var(--s6);}
 .project-summary p{font-family:var(--font-sans);font-size:var(--text-md);color:var(--text);line-height:var(--leading-relaxed);margin-bottom:var(--s5);}
 .project-summary p:last-child{margin-bottom:0;}
 .summary-heading{font-family:var(--font-display);font-size:var(--text-lg);font-weight:700;color:var(--text-strong);margin-bottom:var(--s4);}
+.project-actions{max-width:760px;margin:0 auto;display:flex;align-items:center;gap:var(--s8);flex-wrap:wrap;}
 
 /* ─── README ──────────────────────────────────────────────────── */
 .readme-wrap{font-family:var(--font-sans);}
@@ -641,6 +647,8 @@ a{color:inherit;text-decoration:none}
     background:var(--accent-subtle);border:1px solid var(--border);border-radius:4px;
     padding:5px 10px;font-size:10.5px;color:var(--text);letter-spacing:.04em;text-align:center;
 }
+.arch-pills{display:flex;gap:8px}
+.arch-pills .arch-pill,.arch-row .arch-box{flex:1}
 .arch-pill.acc{color:var(--accent);border-color:var(--accent-border);background:var(--accent-subtle)}
 .arch-pill.net{color:var(--tag-net-text);border-color:var(--tag-net-border);background:transparent}
 .arch-pill.sec{color:var(--tag-sec-text);border-color:var(--tag-sec-border);background:transparent}
@@ -648,7 +656,7 @@ a{color:inherit;text-decoration:none}
 .arch-conn{display:flex;flex-direction:column;align-items:center}
 .arch-conn-label{font-size:9.5px;color:var(--text-muted);letter-spacing:.1em;text-transform:uppercase;padding:2px 0}
 .arch-conn-label.acc{color:var(--accent)}
-.arch-group{border:1px dashed var(--accent-border);border-radius:8px;padding:14px 16px 16px;position:relative;margin:8px 0}
+.arch-group{border:1px dashed var(--accent-border);border-radius:8px;padding:14px 16px 16px;position:relative;margin:8px 0;width:100%}
 .arch-group-label{
     position:absolute;top:-7px;left:14px;background:var(--bg);
     padding:0 8px;font-size:9px;color:var(--accent);letter-spacing:.15em;
